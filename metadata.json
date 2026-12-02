@@ -1,0 +1,8 @@
+{
+  "name": "Averexa Global",
+  "description": "Multi-jurisdiction corporate group operating registered entities across the USA, United Kingdom, UAE, and Sri Lanka, with a real-time responsive device emulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
